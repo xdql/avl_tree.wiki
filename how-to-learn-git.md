@@ -1,1 +1,1 @@
-please learn it step by step follow the coursera lesson
+[baidu](http://www.baidu.com)please learn it step by step follow the coursera lesson
